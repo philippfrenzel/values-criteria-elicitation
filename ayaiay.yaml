@@ -1,0 +1,29 @@
+apiVersion: v1
+kind: Pack
+metadata:
+  name: values-criteria-elicitation
+  version: 1.0.0
+  display_name: Values & Criteria Elicitation
+  description: Erfasst das 'Warum' hinter Finanzentscheidungen (Sicherheit, Freiheit, Familie). Erstellt eine Werte-Rangliste
+    mit No-Gos und Trade-off-Akzeptanz.
+  repository: https://github.com/philippfrenzel/values-criteria-elicitation
+  license: MIT
+  author:
+    name: Philipp Frenzel
+  keywords:
+  - values
+  - criteria
+  - nlp
+  - coaching
+  - decision-making
+spec:
+  skills:
+  - name: values-criteria-elicitation
+    display_name: Values & Criteria Elicitation
+    description: Erfasst das 'Warum' hinter Finanzentscheidungen (Sicherheit, Freiheit, Familie). Erstellt eine Werte-Rangliste
+      mit No-Gos und Trade-off-Akzeptanz.
+    path: ./skills/SKILL.md
+    tags:
+    - werte
+    - entscheidung
+    - nlp
